@@ -1,0 +1,21 @@
+# Build and packaged artifacts
+build/
+dist/
+java/out/
+java/out_test/
+
+# Python caches and virtual envs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Local keys and secrets
+*.key
+
+# Binary/package outputs
+*.exe
+*.jar
+*.zip
